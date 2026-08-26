@@ -1,0 +1,8 @@
+## .NET 构建产物
+bin/
+obj/
+dist/
+
+## IDE 文件
+.vs/
+*.user
